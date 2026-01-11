@@ -1,0 +1,31 @@
+# Google API Authentication
+google-auth>=2.23.0
+google-auth-oauthlib>=1.1.0
+google-auth-httplib2>=0.1.1
+google-api-python-client>=2.100.0
+
+# HTTP and Data Processing
+requests>=2.31.0
+python-dateutil>=2.8.2
+pandas>=2.1.0
+Pillow>=10.0.0
+
+# Configuration
+python-dotenv>=1.0.0
+
+# MCP Integration Dependencies (macOS only)
+py-applescript>=1.0.3
+
+# Clustering and ML
+scikit-learn>=1.3.0
+numpy>=1.24.0
+
+# Geolocation utilities
+geopy>=2.4.0
+
+# Text matching
+thefuzz>=0.20.0
+python-Levenshtein>=0.21.0  # Speed up thefuzz
+
+# macOS Photos access (optional, only on macOS)
+osxphotos>=0.68.0; sys_platform == "darwin"
