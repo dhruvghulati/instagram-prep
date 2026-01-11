@@ -29,3 +29,6 @@ python-Levenshtein>=0.21.0  # Speed up thefuzz
 
 # macOS Photos access (optional, only on macOS)
 osxphotos>=0.68.0; sys_platform == "darwin"
+
+# Cross-platform iCloud access (works on any platform)
+pyicloud>=2.2.0
